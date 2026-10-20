@@ -1,0 +1,1 @@
+Pravila prispevanja kode za projekt Moje Računalo.
